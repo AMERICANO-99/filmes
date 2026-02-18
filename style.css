@@ -10,6 +10,14 @@ h1 {
     background-color: rgba(255, 0, 0, 0.671);
     font: italic bold 30px/1.5 "Arial", sans-serif;
     cursor: pointer;
+
+}
+
+h1:hover {
+    color: rgba(255, 255, 255, 0.959);
+    background-color: rgba(80, 253, 0, 0.671);
+    transform: scale(1.1);
+    transform: translateX(10px);
 }
 
 .filme1 {
@@ -202,4 +210,5 @@ h1 {
     gap: 10px;
     background-color: rgba(10, 10, 10, 0.425);
 }
+
 
